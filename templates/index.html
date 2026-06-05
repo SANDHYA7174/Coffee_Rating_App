@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quick Note App</title>
+</head>
+
+<body>
+
+<h1>Quick Note App</h1>
+
+<form action="/add" method="POST">
+<input type="text" name="note" required>
+<button type="submit">Save</button>
+</form>
+
+<h2>Saved Notes</h2>
+
+<ul>
+{% for note in notes %}
+<li>{{ note[1] }}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
